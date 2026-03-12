@@ -36,7 +36,7 @@ export default function Impact() {
           <div className="absolute inset-0 bg-green-deep/50" />
           <div className="absolute inset-0 flex items-center justify-center">
             <p className="text-cream text-center font-serif text-[1.1rem] italic px-4 max-w-[600px] leading-relaxed">
-              "Every garment rescued from Mathare&apos;s waterways is a step toward a cleaner, more dignified community."
+              &quot;Every garment rescued from Mathare&apos;s waterways is a step toward a cleaner, more dignified community.&quot;
             </p>
           </div>
         </div>

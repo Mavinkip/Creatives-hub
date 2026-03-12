@@ -23,7 +23,7 @@ export default function Mission() {
           Built by Community
         </h2>
         <blockquote className="font-baskerville italic text-[1.45rem] text-brown-mid leading-[1.55] border-l-4 border-terracotta pl-6 my-8">
-          "TEXTILE Waste is not waste until we waste it."
+          &quot;TEXTILE Waste is not waste until we waste it.&quot;
         </blockquote>
         <p className="text-base text-[#555] leading-[1.8] mt-4">
           The Upcyclers Creative Hub is rooted in the belief that every scrap of TEXTILE
